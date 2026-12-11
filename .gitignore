@@ -1,0 +1,12 @@
+# Arduino build artifacts & temporary files
+*.hex
+*.elf
+*.eep
+*.bin
+*.tmp
+*.bak
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
